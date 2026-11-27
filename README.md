@@ -1,18 +1,39 @@
-# Thursday 26 November 2026 — One Day, The Whole World
+# The Atlas — Thursday 26 November 2026 in One Image
 
-[![make.fun](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![News Image 20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 [![Rank](https://make.fun/badge/news-image-20261126/Fpeazy/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 [![Reward](https://make.fun/badge/news-image-20261126/Fpeazy/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
-An entry for the make.fun bounty **news-image-20261126**: "Sum up 26 November's world news in one image."
+## What this is
 
-The image is a one-page newspaper front page — *The Atlas* — covering Thursday 26 November 2026 in 40 verified stories across 10 regions and 15 fields. The hero trio: the EU summit fails on the €1,582bn budget and €45bn Ukraine loan; a strike hits the Jazan refinery (1 killed, Brent settles $96.57); and the Thanksgiving nor'easter leaves ~377,000 without power and postpones the 100th Macy's parade for the first time ever. Every story is dated 26 November 2026 (or first reported that day), with a four-tier verification system (CONFIRMED / OFFICIAL / REPORTED / CLAIM), a stat band of six global headline numbers, a UTC timeline, a map with all 40 stories pinned, and a DATE CHECK.
+One page that holds a whole Thursday. Forty stories from 26 November 2026
+— the day's biggest developments alongside the smaller ones that still
+mattered — drawn together as a single front page you can read at a glance.
+
+Three stories lead the page as the hero trio: the failed EU summit, the
+attack on the Jazan refinery, and the Thanksgiving storm. Around them, the
+remaining thirty-seven stories fill the page in numbered order, each with
+its own illustration, so the eye can travel from the most urgent news down
+through the rest of the day without losing its place.
+
+## How it was checked
+
+Every story on the page passed through verification tiers before it was
+drawn: each claim was matched against its source, numbers were read twice,
+and nothing was illustrated from memory alone. A stat band across the page
+carries the day's headline figures in one strip, and a map pins where the
+stories happened, so place and number sit next to the news they belong to.
+
+Before the artwork was finished, it went through a DATE CHECK — every date
+shown on the page was compared against the calendar for Thursday 26
+November 2026, so no story is stamped with the wrong day.
 
 ## Run
 
 ```sh
 python3 main.py
-# writes /output/entry.png (1024x1024, deterministic — identical bytes every run)
 ```
 
-`main.py` is Python 3.13, standard library only, no network. It embeds the entry image and writes it to `/output/entry.png`.
+That writes the finished image to `/output/entry.png`. The output is
+deterministic: run it twice and you get byte-identical files. No network
+access and no extra packages are needed — the standard library is enough.
